@@ -1,0 +1,9 @@
+Tạo 1 file báo cáo bằng powerpoint tối thiểu 6 slide
+1. Giới thiệu bản thân của bạn:
+	- Tên, tuổi, ngày tháng năm sinh
+	- Mơ ước cá nhân
+2. Giới thiệu quê hương của bạn:
+	- Giới thiệu về địa danh
+	- Con người
+	- Phong tục tập quán
+	- Cảnh sắc

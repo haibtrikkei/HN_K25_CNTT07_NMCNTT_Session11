@@ -1,0 +1,6 @@
+Ứng dụng của powperpoint trong thực tế:
+1. Giáo viên sử dụng powperpoint để trình chiếu các bài học
+	-> Giảng dạy
+2. Sử dụng trong các hội nghị, hội thảo, cuộc họp
+3. Báo cáo các project của sinh viên
+...
